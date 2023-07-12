@@ -15,5 +15,3 @@
 
 * 正式版を出すまではプレイ動画の投稿はしないでください．ただし，Twitterでの投稿だけはOKとします．
 
-test url: https://github.com/Keeema-1/MobTamer
-
