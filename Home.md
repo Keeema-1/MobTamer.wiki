@@ -1,6 +1,6 @@
 # モブをテイムしてペットにできるデータパック「MobTamer」
 
-製作者Twitter @keeema_1
+製作者Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 **本データパックをダウンロードする前に，最低限このページだけは読んでください．**
 
