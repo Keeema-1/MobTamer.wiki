@@ -1,8 +1,8 @@
 # モブをテイムしてペットにできるデータパック「MobTamer」
 
-製作者Twitter [@keeema_1](https://twitter.com/keeema_1)
+　製作者Twitter [@keeema_1](https://twitter.com/keeema_1)
 
-**本データパックをダウンロードする前に，最低限このページだけは読んでください．**
+　**本データパックをダウンロードする前に，最低限このページだけは読んでください．**
 
 ###  - 注意点
 
@@ -20,8 +20,8 @@
 
 ###  - データパック解説
 
-[データパック解説はこちら](https://github.com/Keeema-1/MobTamer/wiki/データパック解説)
+　[[データパック解説ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/データパック解説)
 
-###  - ダウンロード用ページはこちら
+###  - ダウンロード
 
-[ダウンロード用ページはこちら](https://github.com/Keeema-1/MobTamer/wiki/ダウンロード用ページ)
+　[[ダウンロード用ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/ダウンロード用ページ)
