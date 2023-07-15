@@ -17,3 +17,11 @@
 
 * 本データパックはMinecraftのゲームシステムをそのまま使用している部分が大きいため、ゲームシステムの仕様によって予期せぬ挙動を起こす場合があります。
   * [仕様に関する注意点はこちら](https://github.com/Keeema-1/MobTamer/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%91%E3%83%83%E3%82%AF%E8%A7%A3%E8%AA%AC#--%E6%B3%A8%E6%84%8F%E7%82%B9)
+
+###  - データパック解説
+
+[データパック解説はこちら](https://github.com/Keeema-1/MobTamer/wiki/データパック解説)
+
+###  - ダウンロード用ページはこちら
+
+[ダウンロード用ページはこちら](https://github.com/Keeema-1/MobTamer/wiki/ダウンロード用ページ)
