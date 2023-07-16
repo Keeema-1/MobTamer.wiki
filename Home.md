@@ -1,4 +1,4 @@
-# モブをテイムしてペットにできるデータパック「MobTamer」
+# 0. モブをテイムしてペットにできるデータパック「MobTamer」
 
 　製作者Twitter [@keeema_1](https://twitter.com/keeema_1)
 
