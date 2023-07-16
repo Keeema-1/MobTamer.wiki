@@ -25,3 +25,11 @@
 ###  - ダウンロード
 
 　[[ダウンロード用ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/2．ダウンロード用ページ)
+
+### - コンタクト
+
+　Twitter [@keeema_1](https://twitter.com/keeema_1)
+
+　バグ報告等は下の質問箱、YouTubeコメント、twitter等からお願いします。
+
+　[質問箱](https://peing.net/ja/8479eb853e5d00)
