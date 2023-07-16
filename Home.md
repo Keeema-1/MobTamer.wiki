@@ -20,7 +20,7 @@
 
 ###  - データパック解説
 
-　[[データパック解説ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/データパック解説)
+　[[データパック解説ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/1.データパック解説)
 
 ###  - ダウンロード
 
