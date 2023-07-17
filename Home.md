@@ -32,4 +32,5 @@
 
 　バグ報告等は下の質問箱、YouTubeコメント、twitter等からお願いします。
 
+　[Twitter フィードバック受付用ツイート](https://twitter.com/keeema_1/status/1680936682441555969?s=20)
 　[質問箱](https://peing.net/ja/8479eb853e5d00)
