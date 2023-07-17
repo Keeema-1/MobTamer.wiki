@@ -26,6 +26,10 @@
 
 　[[ダウンロード用ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/2．ダウンロード用ページ)
 
+###  - 紹介動画
+
+　[[紹介動画はこちら]](https://youtu.be/44gE9PiCQkA)
+
 ### - コンタクト
 
 　Twitter [@keeema_1](https://twitter.com/keeema_1)
