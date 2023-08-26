@@ -21,7 +21,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 * I would also like you to contact me if the English is inappropriate.
 
 * Since a large part of this data pack uses the Minecraft game system as is, unexpected behavior may occur depending on the specifications of the game system.
-  * Notes on specifications are [Here](https://github.com/Keeema-1/MobTamer/wiki/1．データパック解説#--注意点)
+  * Notes on specifications are [Here](https://github.com/Keeema-1/MobTamer/wiki/1.-Datapack-Description#--cautions)
     * Please be sure to check **<especially important>**.
 
 * Problems may occur when used in conjunction with mods or other data packs.
