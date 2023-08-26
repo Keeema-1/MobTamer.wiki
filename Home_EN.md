@@ -3,7 +3,7 @@
 
 Twitter [@keeema_1](https://twitter.com/keeema_1)
 
-![サムネ3](https://github.com/Keeema-1/MobTamer/assets/92374693/8b7756aa-52b1-4a50-805d-9a04f1fb567d)
+![サムネEnglish](https://github.com/Keeema-1/MobTamer/assets/92374693/769a0078-c70b-4540-aa81-ea870f5a4cde)
 
 　**Please read at least this page before downloading this data pack.**
 
