@@ -38,7 +38,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 ###  - Data Pack Description
 
-　[[Data pack explanation page]](https://github.com/Keeema-1/MobTamer/wiki/1．データパック解説)
+　[[Data pack explanation page]](https://github.com/Keeema-1/MobTamer/wiki/1.-Datapack-Description)
 
 ###  - Download
 
