@@ -1,3 +1,4 @@
+【**日本語**｜[English](https://github.com/Keeema-1/MobTamer/wiki/Home_EN)】
 # モブをテイムしてペットにできるデータパック「MobTamer（モブテイマー）」
 
 制作者Twitter [@keeema_1](https://twitter.com/keeema_1)
