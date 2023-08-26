@@ -34,8 +34,6 @@
 > データパック配布ページ：  
 > https://github.com/Keeema-1/MobTamer/wiki
 
-* ベータ版でのプレイ動画を投稿する際は、ベータ版であることを動画内で言及してください。
-
 ###  - データパック解説
 
 　[[データパック解説ページはこちら]](https://github.com/Keeema-1/MobTamer/wiki/1．データパック解説)
