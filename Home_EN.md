@@ -1,3 +1,4 @@
+【[日本語](https://github.com/Keeema-1/MobTamer/wiki)｜**English**】
 # Data pack for taming mobs and turning them into pets "MobTamer"
 
 Twitter [@keeema_1](https://twitter.com/keeema_1)
