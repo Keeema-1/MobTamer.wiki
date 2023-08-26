@@ -42,7 +42,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 ###  - Download
 
-　[[Download page]](https://github.com/Keeema-1/MobTamer/wiki/2．ダウンロード用ページ)
+　[[Download page]](https://github.com/Keeema-1/MobTamer/wiki/2.-Download-Page)
 
 ###  - Explanatory Video (Japanese)
 
