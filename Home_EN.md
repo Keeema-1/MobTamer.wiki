@@ -9,7 +9,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 ###  - Caution.
 
-* This data pack is intended to be played with **Minecraft Java Edition version 1.20.1**, even the Java version will not work well with previous versions.
+* This data pack is intended to be played with **Minecraft Java Edition version 1.20.1 or 1.19.4**, even the Java version will not work well with previous versions.
 
 * It also works in multiplayer.
 
