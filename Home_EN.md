@@ -47,7 +47,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 ###  - Explanatory Video (Japanese)
 
-　[[Explanatory Video]](https://youtu.be/s-EAcvSpaZo)
+　[[Introduction Video]](https://youtu.be/3eJHpMek-UI)
 
 ### - Contact
 
