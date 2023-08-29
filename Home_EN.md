@@ -45,7 +45,7 @@ Twitter [@keeema_1](https://twitter.com/keeema_1)
 
 　[[Download page]](https://github.com/Keeema-1/MobTamer/wiki/2.-Download-Page)
 
-###  - Video
+###  - Videos
 
 　[[Introduction Video]](https://youtu.be/3eJHpMek-UI)
 
